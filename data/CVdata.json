@@ -1,0 +1,107 @@
+{
+  "profile": {
+    "title": "Marketing Leader",
+    "professionalSummary": "Results-driven marketing leader with over a decade of experience building and scaling high-impact digital and brand campaigns for both B2B and B2C companies. Skilled at translating complex business objectives into clear marketing roadmaps that drive measurable growth across social media, search, email, content marketing and performance channels. Known for combining data-driven decision-making with creative storytelling, turning customer and market insights into campaigns that increase engagement, conversion rates and lifetime value while strengthening overall brand positioning. Proven track record of leading cross-functional teams, managing sizeable marketing budgets and delivering double-digit revenue and traffic growth in highly competitive markets. Experienced in global expansion, go-to-market planning and partnership development, including launching brands in new regions and building long-term collaborations that support sustainable business growth. Adept at marketing analytics, A/B testing and marketing automation, continuously optimizing funnels from awareness to retention. Passionate about mentoring and developing teams, establishing clear KPIs and processes, and fostering a culture of collaboration, innovation and accountability.",
+    "careerObjectives": "Dedicated to driving sustainable business growth through innovative marketing strategies and data-driven decision-making. Focused on strengthening brand identity, expanding international market presence, and fostering long-term customer relationships. Committed to leading high-performing teams and delivering measurable results that align with overall company vision and goals.",
+    "profileImages": [
+      "ekre-valituim-meeskandidaat-v0-v4rm9023whma1(1).jpg",
+      "2.jpg",
+      "33.jpg"
+    ],
+    "contact": {
+      "email": "andres.trummal@tktk.ee",
+      "phone": "+37212345678",
+      "linkedin": "https://linkedin.com/in/andres_trummal",
+      "cv": "https://www.cvkeskus.ee",
+      "location": "Tallinn, Estonia"
+    },
+    "languages": ["Estonian", "Russian", "English", "German"],
+    "skills": ["Excel", "Erply", "R Language", "Google Analytics", "Canva", "Photoshop", "Figma"],
+    "coreSkills": {
+      "digital_marketing_analytics": ["SEO/SEM", "Social media", "Data analytics", "CRM systems"],
+      "business_growth_partnerships": ["Revenue growth", "Global partnerships", "Budgeting", "ROI optimization"],
+      "marketing_strategy_leadership": ["Brand positioning", "Market analysis", "Team management", "Strategic planning"]
+    }
+  },
+  "workExperience": [
+    {
+      "role": "Marketing Manager",
+      "company": "BrightWave Media",
+      "period": "2021 - Present",
+      "highlights": [
+        "Spearheaded digital marketing campaigns that increased online sales by 45%",
+        "Managed a team of 6 marketing specialists and streamlined workflows, reducing project delivery time by 20%",
+        "Introduced data-driven strategies using Google Analytics, improving ROI tracking accuracy by 30%",
+        "Built partnerships with influencers, resulting in a 50% boost in brand awareness"
+      ]
+    },
+    {
+      "role": "Digital Marketing Specialist",
+      "company": "NextGen Solutions",
+      "period": "2018 - 2021",
+      "highlights": [
+        "Designed and executed SEO strategies that improved website ranking from page 3 to top 5 search results",
+        "Increased organic website traffic by 70% within one year through targeted content campaigns",
+        "Implemented social media campaigns across 4 platforms, reaching an audience of over 500,000 users",
+        "Analyzed campaign performance and optimized ad spend, reducing costs by 25%"
+      ]
+    },
+    {
+      "role": "Content Marketing Coordinator",
+      "company": "BrightWave Creative Mind Agency",
+      "period": "2016 - 2018",
+      "highlights": [
+        "Produced high-quality blog articles, email newsletters, and ad copy, boosting customer engagement by 35%",
+        "Coordinated content calendars and collaborated with designers and copywriters for brand consistency",
+        "Assisted in rebranding project that refreshed company's visual identity and increased client retention by 15%",
+        "Supported social media growth, doubling follower count within 12 months"
+      ]
+    },
+    {
+      "role": "Marketing Assistant",
+      "company": "Visionary Group",
+      "period": "2015 - 2016",
+      "highlights": [
+        "Spearheaded digital marketing campaigns that increased online sales by 45%",
+        "Managed a team of 6 marketing specialists and streamlined workflows, reducing project delivery time by 20%",
+        "Introduced data-driven strategies using Google Analytics, improving ROI tracking accuracy by 30%",
+        "Built partnerships with influencers, resulting in a 50% boost in brand awareness"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Marketing",
+      "institution": "University of Amsterdam",
+      "period": "2016 - 2018",
+      "highlights": [
+        "Specialized in Digital Marketing and Consumer Behavior",
+        "Thesis: Impact of Social Media Engagement on Brand Loyalty"
+      ]
+    },
+    {
+      "degree": "Bachelor of Business Administration",
+      "institution": "Tallinn University of Technology",
+      "period": "2012 - 2016",
+      "highlights": ["Major: Marketing & Management", "Graduated with Honors"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Global Expansion 2022",
+      "description": "Led marketing initiatives that successfully entered 3 new international markets, increasing global revenue by 35%."
+    },
+    {
+      "title": "Brand Recognition Award 2021",
+      "description": "Recognized for building a rebranding strategy that boosted brand awareness and secured an industry excellence award."
+    },
+    {
+      "title": "Digital Growth 2020",
+      "description": "Implemented data-driven campaigns across digital platforms, growing online engagement by 300% in under 12 months."
+    },
+    {
+      "title": "Partnership Excellence 2019",
+      "description": "Negotiated and secured 15+ strategic partnerships, strengthening market presence and customer trust."
+    }
+  ]
+}

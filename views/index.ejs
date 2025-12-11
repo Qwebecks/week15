@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <% const profile = (CV && CV.profile) || {}; %>
+    <% const workExperience = (CV && CV.workExperience) || []; %>
+    <% const education = (CV && CV.education) || []; %>
+    <% const achievements = (CV && CV.achievements) || []; %>
+    <% const coreSkills = (profile && profile.coreSkills) || {}; %>
+    <% const profileImages = Array.isArray(profile.profileImages) ? profile.profileImages : []; %>
+    <% const mainImage = profileImages.length ? `images/${profileImages[0]}` : 'images/ekre-valituim-meeskandidaat-v0-v4rm9023whma1(1).jpg'; %>
+    <title>CV <%= profile.name || "" %></title>
+    <script src="https://kit.fontawesome.com/f0d97a6db4.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- LEFT COLUMN -->
+        <div class="left_column">
+            <header>
+                <div class="name name--white" tabindex="0"></div>
+                <div class="image-container">
+                    <img src="<%= mainImage %>" alt="cover photo">
+                </div>
+                <div class="professional_summary">
+                    <h2 class="main_title">Professional Summary</h2>
+                    <p id="professional_summary_text" class="professional_summary_text"><%= profile.professionalSummary || "" %></p>
+                </div>
+            </header>
+
+            <div class="languages_skills">
+                <div class="languages">
+                    <h2 class="main_title">Languages <i class="fa-solid fa-language"></i></h2>
+                    <h3 class="sub_title">
+                        <ol class="languages" id="languagesList">
+                            <% if (Array.isArray(profile.languages)) { %>
+                                <% profile.languages.forEach((language) => { %>
+                                    <li><%= language %></li>
+                                <% }); %>
+                            <% } %>
+                        </ol>
+                    </h3>
+                </div>
+                <div class="skills">
+                    <h2 class="main_title">Skills <i class="fa-solid fa-person-running"></i></h2>
+                    <h3 class="sub_title">
+                        <ol class="skills" id="skillsList">
+                            <% if (Array.isArray(profile.skills)) { %>
+                                <% profile.skills.forEach((skill) => { %>
+                                    <li><%= skill %></li>
+                                <% }); %>
+                            <% } %>
+                        </ol>
+                    </h3>
+                </div>
+            </div>
+
+            <div class="career_objectives">
+                <h2 class="main_title">Career Objectives <i class="fa-solid fa-arrow-trend-up"></i></h2>
+                <p id="career_objectives_text" class="career_objectives_text"><%= profile.careerObjectives || "" %></p>
+            </div>
+
+            <footer>
+                <div class="contact_information">
+                    <h2 class="main_title">Contact Information <i class="fa-solid fa-phone"></i></h2>
+                    <ol class="contact_information" id="contactList">
+                        <% if (profile.contact && profile.contact.email) { %>
+                            <li>Email: <a href="mailto:<%= profile.contact.email %>"><%= profile.contact.email %></a></li>
+                        <% } %>
+                        <% if (profile.contact && profile.contact.phone) { %>
+                            <li>Phone: <a href="tel:<%= profile.contact.phone %>"><%= profile.contact.phone %></a></li>
+                        <% } %>
+                        <% if (profile.contact && profile.contact.linkedin) { %>
+                            <li>LinkedIn: <a href="<%= profile.contact.linkedin %>"><%= profile.contact.linkedin %></a></li>
+                        <% } %>
+                        <% if (profile.contact && profile.contact.cv) { %>
+                            <li>CV Keskus: <a href="<%= profile.contact.cv %>"><%= profile.contact.cv %></a></li>
+                        <% } %>
+                        <% if (profile.contact && profile.contact.location) { %>
+                            <li>Location: <%= profile.contact.location %></li>
+                        <% } %>
+                    </ol>
+                </div>
+            </footer>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right_column">
+            <div class="work_experience">
+                <h2 class="main_title">Work Experience <i class="fa-solid fa-briefcase"></i></h2>
+                <% workExperience.forEach((item) => { %>
+                    <div class="work-entry">
+                        <h3 class="sub_title"><%= item.role %></h3>
+                        <h4 class="subsub_title"><%= item.company %> | <%= item.period %></h4>
+                        <ul>
+                            <% if (Array.isArray(item.highlights)) { %>
+                                <% item.highlights.forEach((highlight) => { %>
+                                    <li><%= highlight %></li>
+                                <% }); %>
+                            <% } %>
+                        </ul>
+                    </div>
+                <% }); %>
+            </div>
+
+            <div class="education">
+                <h2 class="main_title">Education <i class="fa-solid fa-graduation-cap"></i></h2>
+                <% education.forEach((item) => { %>
+                    <div class="education-entry">
+                        <h3 class="sub_title"><%= item.degree %></h3>
+                        <h4 class="subsub_title"><%= item.institution %> | <%= item.period %></h4>
+                        <ul>
+                            <% if (Array.isArray(item.highlights)) { %>
+                                <% item.highlights.forEach((highlight) => { %>
+                                    <li><%= highlight %></li>
+                                <% }); %>
+                            <% } %>
+                        </ul>
+                    </div>
+                <% }); %>
+            </div>
+
+            <div class="core_skills">
+                <h2 class="main_title">Core Skills <i class="fa-solid fa-flask"></i></h2>
+                <div class="marketing_strategy_leadership">
+                    <h3 class="sub_title">Marketing Strategy & Leadership</h3>
+                    <ul id="marketing_strategy_leadership">
+                        <% if (Array.isArray(coreSkills.marketing_strategy_leadership)) { %>
+                            <% coreSkills.marketing_strategy_leadership.forEach((item) => { %>
+                                <li><%= item %></li>
+                            <% }); %>
+                        <% } %>
+                    </ul>
+                </div>
+                <div class="digital_marketing_analytics">
+                    <h3 class="sub_title">Digital Marketing & Analytics</h3>
+                    <ul id="digital_marketing_analytics">
+                        <% if (Array.isArray(coreSkills.digital_marketing_analytics)) { %>
+                            <% coreSkills.digital_marketing_analytics.forEach((item) => { %>
+                                <li><%= item %></li>
+                            <% }); %>
+                        <% } %>
+                    </ul>
+                </div>
+                <div class="business_growth_partnerships">
+                    <h3 class="sub_title">Business Growth & Partnerships</h3>
+                    <ul id="business_growth_partnerships">
+                        <% if (Array.isArray(coreSkills.business_growth_partnerships)) { %>
+                            <% coreSkills.business_growth_partnerships.forEach((item) => { %>
+                                <li><%= item %></li>
+                            <% }); %>
+                        <% } %>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="key_achievements">
+                <h2 class="main_title">Key Achievements <i class="fa-solid fa-trophy"></i></h2>
+                <% achievements.forEach((item) => { %>
+                    <div class="achievement-entry">
+                        <h3 class="sub_title"><%= item.title %></h3>
+                        <p><%= item.description %></p>
+                    </div>
+                <% }); %>
+            </div>
+        </div>
+    </div>
+
+    <script id="cv-data" type="application/json"><%- JSON.stringify(CV || {}) %></script>
+    <script>
+        try {
+            window.__CV__ = JSON.parse(document.getElementById('cv-data').textContent || "{}");
+        } catch (error) {
+            console.error("Failed to parse embedded CV data", error);
+            window.__CV__ = {};
+        }
+    </script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
